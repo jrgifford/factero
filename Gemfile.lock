@@ -6,7 +6,7 @@ GEM
     cairo (1.12.2)
       pkg-config
     clipboard (1.0.1)
-    facter (1.6.10)
+    facter (2.4.1)
     gdk_pixbuf2 (1.1.3)
       glib2 (>= 1.1.3)
     glib2 (1.1.3)
